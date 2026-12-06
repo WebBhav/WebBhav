@@ -4,8 +4,8 @@
 
 I take AI from demo to daily use. Currently owning AI product workflows across Procure-to-Pay at **Moglix**—spanning document intelligence, semantic search, RAG grounding, and autonomous enterprise operations. Outside of work, I love shipping local-first AI utilities, browser extensions, Android apps, and functional product prototypes.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-vaibhav--singhal.netlify.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://vaibhav-singhal.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaibhav_Singhal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav-singhal-iit-ropar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vaibhav--singhal.netlify.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://vaibhav-singhal.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-vaibhavsinghal2808%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavsinghal2808@gmail.com)
 
 ---
